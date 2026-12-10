@@ -13,3 +13,5 @@ _build
 street_trees_2015.csv
 rodent_complaints_*.csv
 irs_zip_*.csv
+collisions_*.csv
+weather_*.csv
